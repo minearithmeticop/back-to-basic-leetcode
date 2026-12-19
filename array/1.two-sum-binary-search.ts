@@ -5,7 +5,7 @@
  */
 
 // @lc code=start
-function twoSum(nums: number[], target: number): number[] {
+function twoSumBinarySearch(nums: number[], target: number): number[] {
   // find index of two numbers that add up to target
   // i want to optimize brute force solution
   // first, i think it need to sort the array, but i need to return the index of the original array
