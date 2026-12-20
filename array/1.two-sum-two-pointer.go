@@ -14,9 +14,9 @@ type indexedNum struct {
 	idx int
 }
 
-func twoSumBinarySearch(nums []int, target int) []int {
+func twoSumTwoPointer(nums []int, target int) []int {
 	// how i think can see in typescript
-	// binary search solution
+	// two pointer solution
 	indexed := make([]indexedNum, len(nums))
 	for i, v := range nums {
 		indexed[i] = indexedNum{val: v, idx: i}
